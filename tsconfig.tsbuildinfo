@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/config.ts","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/addressing/metricaddressing.ts","./src/components/mapview.tsx","./src/lib/exportdata.ts","./src/lib/pluscode.ts"],"errors":true,"version":"6.0.3"}

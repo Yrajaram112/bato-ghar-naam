@@ -1,0 +1,32 @@
+{
+  "name": "lahan-map",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Web map of Lahan, Nepal with Plus Codes and a metric house-addressing engine (MAS-aligned proof-of-concept).",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "fetch-data": "node scripts/fetch-data.mjs",
+    "verify": "tsx scripts/verify-engine.ts"
+  },
+  "dependencies": {
+    "@turf/turf": "^7.3.5",
+    "maplibre-gl": "^5.24.0",
+    "open-location-code": "^1.0.3",
+    "rbush": "^4.0.1",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@types/rbush": "^4.0.0",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.2",
+    "osmtogeojson": "^3.0.0-beta.5",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.16"
+  }
+}
